@@ -1,1 +1,1 @@
-{"updated":"2026-12-05T13:34:07Z","source":"nasstatus.faa.gov","counts":{"ground_stops":1,"delay_programs":0},"programs":[{"airport":"DEN","icao":"KDEN","program":"ground_stop","reason":"other","bounds":{},"end_time":"7:30 am MST","since":1796477053}]}
+{"updated":"2026-12-05T13:39:07Z","source":"nasstatus.faa.gov","counts":{"ground_stops":1,"delay_programs":0},"programs":[{"airport":"DEN","icao":"KDEN","program":"ground_stop","reason":"other","bounds":{},"end_time":"7:30 am MST","since":1796477053}]}
