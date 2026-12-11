@@ -1,1 +1,1 @@
-{"updated":"2026-12-11T20:59:09Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"SNA","icao":"KSNA","program":"arr_dep","reason":"VOL:Compacted Demand","bounds":{"min":31,"max":45},"end_time":"","since":1797020353}]}
+{"updated":"2026-12-11T21:04:07Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"SNA","icao":"KSNA","program":"arr_dep","reason":"VOL:Compacted Demand","bounds":{"min":31,"max":45},"end_time":"","since":1797020353}]}
