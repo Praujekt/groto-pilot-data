@@ -1,1 +1,1 @@
-{"updated":"2026-12-13T02:39:08Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"EWR","icao":"KEWR","program":"ground_delay","reason":"security","bounds":{"avg":125,"max":541},"end_time":"","since":1797098047}]}
+{"updated":"2026-12-13T02:44:08Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"EWR","icao":"KEWR","program":"ground_delay","reason":"security","bounds":{"avg":125,"max":541},"end_time":"","since":1797098047}]}
