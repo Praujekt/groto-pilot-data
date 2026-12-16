@@ -1,1 +1,1 @@
-{"updated":"2026-12-16T15:24:08Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"LGA","icao":"KLGA","program":"arr_dep","reason":"TM Initiatives:SWAP:WX","bounds":{"min":16,"max":30},"end_time":"","since":1797433148}]}
+{"updated":"2026-12-16T15:29:12Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"LGA","icao":"KLGA","program":"arr_dep","reason":"TM Initiatives:SWAP:WX","bounds":{"min":16,"max":30},"end_time":"","since":1797433148}]}
