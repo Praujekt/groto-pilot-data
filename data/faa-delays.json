@@ -1,1 +1,1 @@
-{"updated":"2026-12-16T13:54:10Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"JFK","icao":"KJFK","program":"arr_dep","reason":"TM Initiatives:SWAP:WX","bounds":{"min":16,"max":30},"end_time":"","since":1797422951}]}
+{"updated":"2026-12-16T13:59:09Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"JFK","icao":"KJFK","program":"arr_dep","reason":"TM Initiatives:SWAP:WX","bounds":{"min":16,"max":30},"end_time":"","since":1797422951}]}
