@@ -1,1 +1,1 @@
-{"updated":"2026-12-24T05:24:13Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"MSP","icao":"KMSP","program":"ground_delay","reason":"snow or ice","bounds":{"avg":134,"max":257},"end_time":"","since":1798047257}]}
+{"updated":"2026-12-24T05:29:12Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"MSP","icao":"KMSP","program":"ground_delay","reason":"snow or ice","bounds":{"avg":134,"max":257},"end_time":"","since":1798047257}]}
