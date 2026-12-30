@@ -1,1 +1,1 @@
-{"updated":"2026-12-30T07:24:09Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"LAS","icao":"KLAS","program":"ground_delay","reason":"other","bounds":{"avg":73,"max":148},"end_time":"","since":1798593551}]}
+{"updated":"2026-12-30T07:29:09Z","source":"nasstatus.faa.gov","counts":{"ground_stops":0,"delay_programs":1},"programs":[{"airport":"LAS","icao":"KLAS","program":"ground_delay","reason":"other","bounds":{"avg":73,"max":148},"end_time":"","since":1798593551}]}
